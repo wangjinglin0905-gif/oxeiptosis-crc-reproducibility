@@ -1,3 +1,9 @@
+# Changes in 0.21.0
+
+This release adds the section and patient detection components (S44), leave-one-gene-out contrasts (S45), and tie-preserving whole-section comparisons (S46). It also includes two Benjamini–Hochberg adjustments for the survival analyses in S7. In the matched background, two sections change percentile coordinates. OX4 estimates and patient-level comparisons are unchanged.
+
+[Details](editions/v0.21.0/increment/README.md)
+
 # Changes in 0.20.1
 
 Adds calibrated H&E, histological compartments and OX4 maps for section SN048_A121573_Rep1. Extends Figure 6 to display all 108 reference-score pairs. Includes input provenance, per-spot scores and both plotting scripts.

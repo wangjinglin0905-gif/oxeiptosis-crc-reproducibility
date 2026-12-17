@@ -1,8 +1,8 @@
 {
-  "version": "0.20.1",
-  "doi": "10.5281/zenodo.24432899",
-  "archive": "OX4_CRC_reproducibility_0.20.1.zip",
-  "asset_url": "https://github.com/wangjinglin0905-gif/oxeiptosis-crc-reproducibility/releases/download/v0.20.1/OX4_CRC_reproducibility_0.20.1.zip",
-  "sha256": "c0008d50d7060e254a02a6112d5ca764c0b169026ba8bfb961902950d3410d75",
-  "inventory": "editions/v0.20.1/Contents_SHA256.txt"
+  "version": "0.21.0",
+  "doi": "10.5281/zenodo.25334620",
+  "archive": "OX4_CRC_reproducibility_0.21.0.zip",
+  "asset_url": "https://github.com/wangjinglin0905-gif/oxeiptosis-crc-reproducibility/releases/download/v0.21.0/OX4_CRC_reproducibility_0.21.0.zip",
+  "sha256": "60354c4765b68cf336a555bbf5d7521d7e17278fc5c39216dcd736a4d2ac3e1f",
+  "inventory": "editions/v0.21.0/Contents_SHA256.txt"
 }
